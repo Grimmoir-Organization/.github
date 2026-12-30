@@ -6,7 +6,7 @@ Grimmoir Organization encourages responsible reporting of security vulnerabiliti
 
 If a repository provides GitHub Private Vulnerability Reporting, use it when possible.
 
-Otherwise, use the security contact method documented by the affected repository or organization.
+Otherwise, email [mr.grimmoir@gmail.com](mailto:mr.grimmoir@gmail.com).
 
 Please do **not** publish exploitable vulnerability details in a public issue before maintainers have had an opportunity to review the report.
 

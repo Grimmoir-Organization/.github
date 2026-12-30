@@ -1,15 +1,11 @@
 # Support
 
-Support arrangements vary between Grimmoir Organization projects.
+Read the repository README, search existing issues, then open an issue with steps to reproduce. Support is best-effort.
 
-Before requesting help:
+Do not publish passwords, tokens, keys or personal information.
 
-1. Read the repository README and documentation.
-2. Search existing issues and discussions.
-3. Review repository-specific support instructions.
+## Help with your own project or problem
 
-Where a project accepts support questions through GitHub Issues or Discussions, provide enough information for others to understand the problem and environment.
+Anyone may ask us for help. The help must be for the cause of good. We expect something in return, and it can be anything. We decide what after we understand the full extent of your problem.
 
-Do not publish credentials, tokens, private keys, or sensitive personal information.
-
-Unless a repository states otherwise, support is provided on a best-effort basis.
+We take no fame or recognition for helping you. What we helped with is yours. Adding us to your contributors, or not, is your choice.

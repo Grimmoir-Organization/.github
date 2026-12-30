@@ -1,6 +1,6 @@
-# Grimmoir Organization · Community
+# Grimmoir Organization · Defaults
 
-This repository contains the shared GitHub profile, community guidelines and contribution defaults used across Grimmoir Organization repositories.
+This repository contains the shared GitHub profile, policies and contribution defaults used across Grimmoir Organization repositories.
 
 > This repository defines organization-wide defaults. Individual projects may override them where project-specific requirements exist.
 
@@ -12,11 +12,7 @@ This repository contains the shared GitHub profile, community guidelines and con
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Default contribution guidance |
 | [`SECURITY.md`](SECURITY.md) | Default security reporting policy |
 | [`SUPPORT.md`](SUPPORT.md) | Default support guidance |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community conduct expectations |
-
-## Community
-
-We want members and contributors to enjoy building, learning, and talking with each other. Our [public profile](profile/README.md) explains our culture, and our [Code of Conduct](CODE_OF_CONDUCT.md) sets expectations for keeping that community welcoming.
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Conduct expectations |
 
 ## Scope
 
