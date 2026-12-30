@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Grimmoir Organization should be a welcoming place to build, learn, talk, and have fun together. Everyone helps shape that environment through how they treat others.
+Grimmoir Organization expects respectful behaviour from everyone who contacts us or uses our project spaces.
 
 ## How We Treat Each Other
 
@@ -10,13 +10,9 @@ Grimmoir Organization should be a welcoming place to build, learn, talk, and hav
 - Respect people's time, boundaries, and availability.
 - Give credit for other people's work and contributions.
 
-## Enjoy Being Here
+## Keep It Focused
 
-Casual conversations, jokes, and sharing interests are welcome. Get to know the people you build with, celebrate small wins, and support each other when things get difficult.
-
-Keep issues and pull requests focused enough for others to follow. Use designated social or general discussion spaces for longer casual conversations.
-
-Humour should be enjoyable for everyone involved. If someone says a joke or conversation makes them uncomfortable, respect that and stop.
+Keep issues and pull requests focused enough for others to follow.
 
 ## What Is Not Acceptable
 

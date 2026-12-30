@@ -5,7 +5,7 @@
 ### Build · Explore · Refine
 
 
-**An independent organization for projects without fixed boundaries.**
+**Technology with purpose. Innovation with intention.**
 
 [![Organization](https://img.shields.io/badge/Organization-Grimmoir-111111?style=flat-square)](https://github.com/Grimmoir-Organization)
 ![Independent](https://img.shields.io/badge/Status-Independent-111111?style=flat-square)
@@ -18,7 +18,7 @@
 
 ## About
 
-**Grimmoir Organization** is an independent organization where people can build projects, explore ideas, and enjoy creating things together.
+**Grimmoir Organization** is an independent technology organization that builds projects, tools and solutions to make everyday life easier.
 
 There is no fixed technology stack, field, or project category that defines the organization.
 
@@ -26,15 +26,22 @@ Projects may exist as independent works, collaborative efforts, experiments, lon
 
 ---
 
-## Our Culture
+## What we do
 
-We want Grimmoir Organization to be a place where people enjoy building things and spending time with each other.
+| Area | What it means |
+| --- | --- |
+| Software | Applications for everyday needs |
+| Tools and utilities | Simpler tasks, less wasted time |
+| Research | New technologies and ideas |
+| Open source | Selected projects under their own licenses |
 
-Share your ideas, try something unusual, show your unfinished work, and ask questions. You do not need to know everything before joining a conversation or starting a project.
+## Projects
 
-There is room for casual chats, jokes, friendships, and celebrating small wins. Help each other through the frustrating parts, give credit, and make everyone feel welcome.
-
-Build something you care about, learn along the way, and have fun together.
+| Project | What it is |
+| --- | --- |
+| [Ophion](https://github.com/Grimmoir-Organization/Ophion-tool-vault-Documentation) | A curated vault of tools, tricks and resources |
+| [Lunera](https://github.com/Grimmoir-Organization/Lunera) | Local music player for Android 8.0+ |
+| [Lunera Lite](https://github.com/Grimmoir-Organization/Lunera-Lite) | Compact music player for Android 6.0+ |
 
 ---
 
@@ -90,20 +97,28 @@ Individual repositories may use different terminology where appropriate.
 
 ## Collaboration
 
-Questions, shared ideas, and conversations are welcome. You can contribute through code, documentation, testing, feedback, or helping someone understand a problem.
+Pull requests are welcome. You can contribute through code, documentation, testing and feedback.
 
-Use each project's available issues, discussions, or other documented channels. Keep issues and pull requests easy to follow, and use general or social spaces for longer casual conversations.
+Use each project's available issues, discussions, or other documented channels. Keep issues and pull requests easy to follow.
 
-Before contributing, review the repository's documentation and any project-specific contribution requirements. If you are unsure where to start, ask.
+Before contributing, review the repository's documentation and any project-specific contribution requirements.
 
-Organization-wide community guidelines are maintained in the [`Grimmoir-Organization/.github`](https://github.com/Grimmoir-Organization/.github) repository.
+Organization-wide guidelines are maintained in the [`Grimmoir-Organization/.github`](https://github.com/Grimmoir-Organization/.github) repository.
+
+---
+
+## Need Help?
+
+Ask us. See our [terms](https://www.grimmoir.live/terms) first.
+
+Contact us by [email](mailto:mr.grimmoir@gmail.com) or [GitHub](https://github.com/Grimmoir-Organization).
 
 ---
 
 ## Principles
 
-**Enjoy building together**  
-Make room for curiosity, friendly conversations, and helping each other learn. People should feel comfortable participating at their own pace.
+**Purpose first**  
+Every project starts with a reason to exist.
 
 **Project autonomy**  
 Each project may define its own architecture, workflow, attribution, and license.
@@ -123,6 +138,6 @@ The organization is intentionally not limited to a predefined field, technology,
 
 ### Grimmoir Organization
 
-*Build what you care about. Learn from each other. Enjoy the process.*
+*Building for a better everyday.*
 
 </div>

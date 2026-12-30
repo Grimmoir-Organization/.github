@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for taking an interest in a project under Grimmoir Organization. We welcome people who want to build, learn, share ideas, and help each other.
+Thanks for taking an interest in a project under Grimmoir Organization. Issues and pull requests are welcome.
 
 Projects may differ substantially in purpose, architecture, workflow, and maintenance model. For that reason, the repository you are contributing to is always the primary source of contribution requirements.
 
@@ -44,6 +44,10 @@ Pull requests should:
 - explain important design decisions when they are not obvious.
 
 Maintainers may request changes, decline a proposal, or redirect work according to the needs of the project.
+
+## Membership and Name
+
+Contributing does not make you a member of the organization. Outsiders may not use the Grimmoir name or claim to be part of the organization without our written permission. Project licenses do not give you our name.
 
 ## Repository-Specific Rules
 
