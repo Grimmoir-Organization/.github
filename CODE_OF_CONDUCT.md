@@ -1,6 +1,6 @@
 # Code of Conduct
 
-This applies to everyone who contacts us or uses our project spaces.
+Grimmoir Organization expects respectful behaviour from everyone who contacts us or uses our project spaces.
 
 ## How We Treat Each Other
 
@@ -9,6 +9,10 @@ This applies to everyone who contacts us or uses our project spaces.
 - Give useful feedback. Disagree with ideas without attacking the person behind them.
 - Respect people's time, boundaries, and availability.
 - Give credit for other people's work and contributions.
+
+## Keep It Focused
+
+Keep issues and pull requests focused enough for others to follow.
 
 ## What Is Not Acceptable
 

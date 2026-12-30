@@ -14,6 +14,10 @@ This repository contains the shared GitHub profile, policies and contribution de
 | [`SUPPORT.md`](SUPPORT.md) | Default support guidance |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Conduct expectations |
 
+## Conduct
+
+Our [public profile](profile/README.md) describes the organization, and our [Code of Conduct](CODE_OF_CONDUCT.md) sets expectations for our project spaces.
+
 ## Scope
 
 These files are intentionally general because Grimmoir Organization is not restricted to one technology, field, development model, or project category.
